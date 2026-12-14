@@ -1,0 +1,8 @@
+requests
+numpy
+pandas
+matplotlib
+mplsoccer
+scikit-learn
+joblib
+jupyter
